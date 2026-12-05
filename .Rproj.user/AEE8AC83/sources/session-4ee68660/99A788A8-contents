@@ -33,11 +33,7 @@ toc-title: "Содержание"
 
 ### Картинка
 
-
-
 ![Кадр из титров Neon Genesis Evangelion](watermelon.webp)
-
-
 
 ## Версии по сериям
 
@@ -57,16 +53,14 @@ eps <- data.frame(
 knitr::kable(eps)
 ```
 
-### График 
+### График
 
 ```{r}
-#| label: fig-performers
-#| echo: false
-#| fig-cap: "Число серий по исполнителям закрывающей песни"
-library(dplyr)
-library(ggplot2)
+#| echo: true
+#| message: false
+#| warning: false
 
-episodes <- tibble::tibble(
+data <- data.frame(
   episode = 1:26,
   performer = c(
     rep("Claire Littley", 4),
@@ -84,16 +78,15 @@ episodes <- tibble::tibble(
   )
 )
 
-episodes |>
-  count(performer) |>
-  mutate(performer = reorder(performer, n)) |>
-  ggplot(aes(x = n, y = performer)) +
-  geom_col(fill = "#5b6cff") +
-  geom_text(aes(label = n), hjust = -0.3) +
-  labs(x = "Число серий", y = NULL) +
-  theme_minimal(base_size = 13)
+barplot(
+  table(data$performer),
+  main = "Кто исполнял закрывающую песню",
+  xlab = "Исполнитель",
+  ylab = "Количество серий",
+  col = "#5b6cff",
+  cex.names = 0.8
+)
 ```
-
 
 ## Вывод
 
