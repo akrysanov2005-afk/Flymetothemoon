@@ -1,18 +1,100 @@
 ---
 title: "Лабораторная_Вариант1"
 author: "Александр Крысанов"
-date: 12.05.2026
-format:
-  html:
-    toc: true
-    toc-depth: 3
+date: "12.05.2026"
+toc: true
+toc-depth: 3
+toc-title: "Содержание"
 ---
 
-## 
+# Fly Me to the Moon
 
-## 
+Песня *Fly Me to the Moon* звучит в титрах **Neon Genesis Evangelion**. И она звучит круто.
 
-:::: callout-note
+Репозиторий сайта: [github.com/akrysanov2005-afk/Flymetothemoon](https://github.com/akrysanov2005-afk/Flymetothemoon)
+
+## История песни
+
+Автор песни — Барт Ховард. Для сериала главную версию аранжировал Тосиюки Омори, а спела её британка Claire Littley
+
+### Зачем нужна песня
+
+Чтобы разбавить напряг в сюжете манямэ. Да-да, это чистая правда! Ну японцы, ну выдумщики!
+
+> Версии песни, по словам критика BFI Камболе Кэмпбелла, бывают от «жутких» до «странных».
+>
+> — [Wikipedia: Fly Me to the Moon (Neon Genesis Evangelion)](https://en.wikipedia.org/wiki/Fly_Me_to_the_Moon_(Neon_Genesis_Evangelion))
+
 ::: callout-note
+## Интересный факт,
+
+заключается в том, что это т.н. врезка.
 :::
-::::
+
+### Картинка
+
+
+
+![Кадр из титров Neon Genesis Evangelion](watermelon.webp)
+
+
+
+## Версии по сериям
+
+### Таблица
+
+```{r}
+#| echo: false
+eps <- data.frame(
+  Серия = 1:26,
+  Исполнитель = c("Claire Littley","Claire Littley","Claire Littley","Claire Littley",
+    "Megumi Hayashibara","Megumi Hayashibara","Yōko Takahashi","Aya",
+    "Yōko Takahashi","Yōko Takahashi","Claire Littley","Yōko Takahashi",
+    "Yōko Takahashi","Yōko Takahashi","Без вокала","Без вокала","Aki",
+    "Claire Littley","Claire Littley","Без вокала","Yōko Takahashi","Aya",
+    "Megumi Hayashibara","Без вокала","Megumi Hayashibara","Megumi Hayashibara")
+)
+knitr::kable(eps)
+```
+
+### График 
+
+```{r}
+#| label: fig-performers
+#| echo: false
+#| fig-cap: "Число серий по исполнителям закрывающей песни"
+library(dplyr)
+library(ggplot2)
+
+episodes <- tibble::tibble(
+  episode = 1:26,
+  performer = c(
+    rep("Claire Littley", 4),
+    "Megumi Hayashibara", "Megumi Hayashibara",
+    "Yōko Takahashi", "Aya", "Yōko Takahashi", "Yōko Takahashi",
+    "Claire Littley",
+    "Yōko Takahashi", "Yōko Takahashi", "Yōko Takahashi",
+    "Без вокала", "Без вокала",
+    "Aki",
+    "Claire Littley", "Claire Littley",
+    "Без вокала",
+    "Yōko Takahashi", "Aya", "Megumi Hayashibara",
+    "Без вокала",
+    "Megumi Hayashibara", "Megumi Hayashibara"
+  )
+)
+
+episodes |>
+  count(performer) |>
+  mutate(performer = reorder(performer, n)) |>
+  ggplot(aes(x = n, y = performer)) +
+  geom_col(fill = "#5b6cff") +
+  geom_text(aes(label = n), hjust = -0.3) +
+  labs(x = "Число серий", y = NULL) +
+  theme_minimal(base_size = 13)
+```
+
+
+## Вывод
+
+Делать манямэ, музыку и сайты - хлопотное занятие.

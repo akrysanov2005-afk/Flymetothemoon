@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+body {
+  background-color: #0b1026;
+  color: #e8ecff;
+  font-family: 'Montserrat', sans-serif;
+}
+
+h1, h2, h3, h4 {
+  color: #ffd9a0;
+  font-weight: 700;
+}
+
+a {
+  color: #8fb4ff;
+}
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600&family=Playfair+Display:wght@700&display=swap');
+
+body {
+  background-color: #0b1026;
+  color: #e8ecff;
+  font-family: 'Exo 2', sans-serif;
+}
+
+h1, h2, h3, h4 {
+  color: #ffd9a0;
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+}
+.callout-note .callout-title-container,
+.callout-note .callout-title-container * {
+  color: #0b1026 !important;
+  font-weight: 700;
+}
+
+.callout-note .callout-body-container,
+.callout-note .callout-body-container * {
+  color: #0b1026;
+}
+.callout-note .callout-body-container,
+.callout-note .callout-body-container * {
+  color: #e8ecff !important;
+}

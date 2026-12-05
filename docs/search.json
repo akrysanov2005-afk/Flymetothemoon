@@ -1,10 +1,31 @@
 [
   {
-    "objectID": "index.html#section-1",
-    "href": "index.html#section-1",
+    "objectID": "index.html",
+    "href": "index.html",
     "title": "Лабораторная_Вариант1",
     "section": "",
-    "text": "Note\n\n\n\n\n\n\n\n\n\nNote"
+    "text": "Песня Fly Me to the Moon звучит в титрах Neon Genesis Evangelion. И она звучит круто.\nРепозиторий сайта: github.com/akrysanov2005-afk/Flymetothemoon\n\n\nАвтор песни — Барт Ховард. Для сериала главную версию аранжировал Тосиюки Омори, а спела её британка Claire Littley\n\n\nЧтобы разбавить напряг в сюжете манямэ. Да-да, это чистая правда! Ну японцы, ну выдумщики!\n\nВерсии песни, по словам критика BFI Камболе Кэмпбелла, бывают от «жутких» до «странных».\n— Wikipedia: Fly Me to the Moon (Neon Genesis Evangelion)\n\n\n\n\n\n\n\nNoteИнтересный факт,\n\n\n\nзаключается в том, что это т.н. врезка.\n\n\n\n\n\n\n\n\nКадр из титров Neon Genesis Evangelion\n\n\n\n\n\n\n\n\n\n\n\n\n\nСерия\nИсполнитель\n\n\n\n\n1\nClaire Littley\n\n\n2\nClaire Littley\n\n\n3\nClaire Littley\n\n\n4\nClaire Littley\n\n\n5\nMegumi Hayashibara\n\n\n6\nMegumi Hayashibara\n\n\n7\nYōko Takahashi\n\n\n8\nAya\n\n\n9\nYōko Takahashi\n\n\n10\nYōko Takahashi\n\n\n11\nClaire Littley\n\n\n12\nYōko Takahashi\n\n\n13\nYōko Takahashi\n\n\n14\nYōko Takahashi\n\n\n15\nБез вокала\n\n\n16\nБез вокала\n\n\n17\nAki\n\n\n18\nClaire Littley\n\n\n19\nClaire Littley\n\n\n20\nБез вокала\n\n\n21\nYōko Takahashi\n\n\n22\nAya\n\n\n23\nMegumi Hayashibara\n\n\n24\nБез вокала\n\n\n25\nMegumi Hayashibara\n\n\n26\nMegumi Hayashibara\n\n\n\n\n\n\n\n\n\n\n\nПрисоединяю пакет: 'dplyr'\n\n\nСледующие объекты скрыты от 'package:stats':\n\n    filter, lag\n\n\nСледующие объекты скрыты от 'package:base':\n\n    intersect, setdiff, setequal, union\n\n\n\n\n\n\n\n\nFigure 1: Число серий по исполнителям закрывающей песни\n\n\n\n\n\n\n\n\n\nДелать манямэ, музыку и сайты - хлопотное занятие."
+  },
+  {
+    "objectID": "index.html#история-песни",
+    "href": "index.html#история-песни",
+    "title": "Лабораторная_Вариант1",
+    "section": "",
+    "text": "Автор песни — Барт Ховард. Для сериала главную версию аранжировал Тосиюки Омори, а спела её британка Claire Littley\n\n\nЧтобы разбавить напряг в сюжете манямэ. Да-да, это чистая правда! Ну японцы, ну выдумщики!\n\nВерсии песни, по словам критика BFI Камболе Кэмпбелла, бывают от «жутких» до «странных».\n— Wikipedia: Fly Me to the Moon (Neon Genesis Evangelion)\n\n\n\n\n\n\n\nNoteИнтересный факт,\n\n\n\nзаключается в том, что это т.н. врезка.\n\n\n\n\n\n\n\n\nКадр из титров Neon Genesis Evangelion"
+  },
+  {
+    "objectID": "index.html#версии-по-сериям",
+    "href": "index.html#версии-по-сериям",
+    "title": "Лабораторная_Вариант1",
+    "section": "",
+    "text": "Серия\nИсполнитель\n\n\n\n\n1\nClaire Littley\n\n\n2\nClaire Littley\n\n\n3\nClaire Littley\n\n\n4\nClaire Littley\n\n\n5\nMegumi Hayashibara\n\n\n6\nMegumi Hayashibara\n\n\n7\nYōko Takahashi\n\n\n8\nAya\n\n\n9\nYōko Takahashi\n\n\n10\nYōko Takahashi\n\n\n11\nClaire Littley\n\n\n12\nYōko Takahashi\n\n\n13\nYōko Takahashi\n\n\n14\nYōko Takahashi\n\n\n15\nБез вокала\n\n\n16\nБез вокала\n\n\n17\nAki\n\n\n18\nClaire Littley\n\n\n19\nClaire Littley\n\n\n20\nБез вокала\n\n\n21\nYōko Takahashi\n\n\n22\nAya\n\n\n23\nMegumi Hayashibara\n\n\n24\nБез вокала\n\n\n25\nMegumi Hayashibara\n\n\n26\nMegumi Hayashibara\n\n\n\n\n\n\n\n\n\n\n\nПрисоединяю пакет: 'dplyr'\n\n\nСледующие объекты скрыты от 'package:stats':\n\n    filter, lag\n\n\nСледующие объекты скрыты от 'package:base':\n\n    intersect, setdiff, setequal, union\n\n\n\n\n\n\n\n\nFigure 1: Число серий по исполнителям закрывающей песни"
+  },
+  {
+    "objectID": "index.html#вывод",
+    "href": "index.html#вывод",
+    "title": "Лабораторная_Вариант1",
+    "section": "",
+    "text": "Делать манямэ, музыку и сайты - хлопотное занятие."
   },
   {
     "objectID": "about.html",
