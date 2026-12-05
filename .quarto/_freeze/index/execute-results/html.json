@@ -1,0 +1,17 @@
+{
+  "hash": "90ccfaf6ae4637fbf416973cf1362c42",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Лабораторная_Вариант1\"\nauthor: \"Александр Крысанов\"\ndate: 12.05.2026\nformat:\n  html:\n    toc: true\n    toc-depth: 3\n---\n\n# Раздел первого уровня\n\n## Подраздел\n\n### Подподраздел\n\n## Форматирование\n\nЭто **полужирный**, *курсив*, ~~зачёркнутый~~ и `код в тексте`.\n\n## Цитата\n\n> Min herze hat betwungen // dicke mine zungen – Hartmann von Aue\n\n## Таблица\n\n| Произведение | Примерная дата | Жанр | Источник сюжета |\n|------------------|------------------|------------------|------------------|\n| «Эрек» | ок. 1180–1192 | артуровский роман | «Эрек и Энида» Кретьена де Труа |\n| «Григорий» | ок. 1195 (по др. данным, 1210) | легенда в стихах | христианская легенда о папе Григории |\n| «Бедный Генрих» | 1190-е | стихотворная повесть | немецкая легенда о рыцаре Генрихе |\n| «Ивейн» | ок. 1200–1203 | артуровский роман | «Ивейн» Кретьена де Труа |\n\n: Эпические произведения Гартмана фон Ауэ\n\n## Картинка\n\n![Гартман фон Ауэ. Миниатюра из Манесского кодекса, ок. 1300 г.](https://commons.wikimedia.org/wiki/Special:FilePath/Codex_Manesse_Hartmann_von_Aue.jpg?width=350)\n\n## Гиперссылка\n\nПодробнее о поэте читай в статье [Гартман фон Ауэ](https://ru.wikipedia.org/wiki/Гартман_фон_Ауэ) в Википедии.\n\n## График и код\n\n\n::: {.cell}\n\n```{.r .cell-code}\nlibrary(ggplot2)\nggplot(mtcars, aes(wt, mpg)) + geom_point()\n```\n\n::: {.cell-output-display}\n![](index_files/figure-html/unnamed-chunk-1-1.png){width=672}\n:::\n:::\n\n\n## Врезка\n\n::: callout-note\n## Заголовок врезки\n\nТекст врезки. Бывают типы note, warning, important, tip, caution.\n:::\n",
+    "supporting": [
+      "index_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
