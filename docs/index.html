@@ -28,41 +28,6 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for syntax highlighting */
-html { -webkit-text-size-adjust: 100%; }
-pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
-pre > code.sourceCode > span:empty { height: 1.2em; }
-.sourceCode { overflow: visible; }
-code.sourceCode > span { color: inherit; text-decoration: inherit; }
-div.sourceCode { margin: 1em 0; }
-pre.sourceCode { margin: 0; }
-@media screen {
-div.sourceCode { overflow: auto; }
-}
-@media print {
-pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
-}
-pre.numberSource code
-  { counter-reset: source-line 0; }
-pre.numberSource code > span
-  { position: relative; left: -4em; counter-increment: source-line; }
-pre.numberSource code > span > a:first-child::before
-  { content: counter(source-line);
-    position: relative; left: -1em; text-align: right; vertical-align: baseline;
-    border: none; display: inline-block;
-    -webkit-touch-callout: none; -webkit-user-select: none;
-    -khtml-user-select: none; -moz-user-select: none;
-    -ms-user-select: none; user-select: none;
-    padding: 0 4px; width: 4em;
-  }
-pre.numberSource { margin-left: 3em;  padding-left: 4px; }
-div.sourceCode
-  {   }
-@media screen {
-pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
-}
 </style>
 
 
@@ -156,20 +121,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#раздел-первого-уровня" id="toc-раздел-первого-уровня" class="nav-link active" data-scroll-target="#раздел-первого-уровня">Раздел первого уровня</a>
-  <ul class="collapse">
-  <li><a href="#подраздел" id="toc-подраздел" class="nav-link" data-scroll-target="#подраздел">Подраздел</a>
-  <ul class="collapse">
-  <li><a href="#подподраздел" id="toc-подподраздел" class="nav-link" data-scroll-target="#подподраздел">Подподраздел</a></li>
-  </ul></li>
-  <li><a href="#форматирование" id="toc-форматирование" class="nav-link" data-scroll-target="#форматирование">Форматирование</a></li>
-  <li><a href="#цитата" id="toc-цитата" class="nav-link" data-scroll-target="#цитата">Цитата</a></li>
-  <li><a href="#таблица" id="toc-таблица" class="nav-link" data-scroll-target="#таблица">Таблица</a></li>
-  <li><a href="#картинка" id="toc-картинка" class="nav-link" data-scroll-target="#картинка">Картинка</a></li>
-  <li><a href="#гиперссылка" id="toc-гиперссылка" class="nav-link" data-scroll-target="#гиперссылка">Гиперссылка</a></li>
-  <li><a href="#график-и-код" id="toc-график-и-код" class="nav-link" data-scroll-target="#график-и-код">График и код</a></li>
-  <li><a href="#врезка" id="toc-врезка" class="nav-link" data-scroll-target="#врезка">Врезка</a></li>
-  </ul></li>
+  <li><a href="#section" id="toc-section" class="nav-link active" data-scroll-target="#section"></a></li>
+  <li><a href="#section-1" id="toc-section-1" class="nav-link" data-scroll-target="#section-1"></a></li>
   </ul>
 </nav>
     </div>
@@ -207,115 +160,38 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<section id="раздел-первого-уровня" class="level1">
-<h1>Раздел первого уровня</h1>
-<section id="подраздел" class="level2">
-<h2 class="anchored" data-anchor-id="подраздел">Подраздел</h2>
-<section id="подподраздел" class="level3">
-<h3 class="anchored" data-anchor-id="подподраздел">Подподраздел</h3>
+<section id="section" class="level2">
+<h2 class="anchored" data-anchor-id="section"></h2>
 </section>
-</section>
-<section id="форматирование" class="level2">
-<h2 class="anchored" data-anchor-id="форматирование">Форматирование</h2>
-<p>Это <strong>полужирный</strong>, <em>курсив</em>, <del>зачёркнутый</del> и <code>код в тексте</code>.</p>
-</section>
-<section id="цитата" class="level2">
-<h2 class="anchored" data-anchor-id="цитата">Цитата</h2>
-<blockquote class="blockquote">
-<p>Min herze hat betwungen // dicke mine zungen – Hartmann von Aue</p>
-</blockquote>
-</section>
-<section id="таблица" class="level2">
-<h2 class="anchored" data-anchor-id="таблица">Таблица</h2>
-<table class="caption-top table">
-<caption>Эпические произведения Гартмана фон Ауэ</caption>
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Произведение</th>
-<th>Примерная дата</th>
-<th>Жанр</th>
-<th>Источник сюжета</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>«Эрек»</td>
-<td>ок. 1180–1192</td>
-<td>артуровский роман</td>
-<td>«Эрек и Энида» Кретьена де Труа</td>
-</tr>
-<tr class="even">
-<td>«Григорий»</td>
-<td>ок. 1195 (по др. данным, 1210)</td>
-<td>легенда в стихах</td>
-<td>христианская легенда о папе Григории</td>
-</tr>
-<tr class="odd">
-<td>«Бедный Генрих»</td>
-<td>1190-е</td>
-<td>стихотворная повесть</td>
-<td>немецкая легенда о рыцаре Генрихе</td>
-</tr>
-<tr class="even">
-<td>«Ивейн»</td>
-<td>ок. 1200–1203</td>
-<td>артуровский роман</td>
-<td>«Ивейн» Кретьена де Труа</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="картинка" class="level2">
-<h2 class="anchored" data-anchor-id="картинка">Картинка</h2>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Codex_Manesse_Hartmann_von_Aue.jpg?width=350" class="img-fluid figure-img"></p>
-<figcaption>Гартман фон Ауэ. Миниатюра из Манесского кодекса, ок. 1300 г.</figcaption>
-</figure>
-</div>
-</section>
-<section id="гиперссылка" class="level2">
-<h2 class="anchored" data-anchor-id="гиперссылка">Гиперссылка</h2>
-<p>Подробнее о поэте читай в статье <a href="https://ru.wikipedia.org/wiki/Гартман_фон_Ауэ">Гартман фон Ауэ</a> в Википедии.</p>
-</section>
-<section id="график-и-код" class="level2">
-<h2 class="anchored" data-anchor-id="график-и-код">График и код</h2>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(mtcars, <span class="fu">aes</span>(wt, mpg)) <span class="sc">+</span> <span class="fu">geom_point</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="cell-output-display">
-<div>
-<figure class="figure">
-<p><img src="index_files/figure-html/unnamed-chunk-1-1.png" class="img-fluid figure-img" width="672"></p>
-</figure>
-</div>
-</div>
-</div>
-</section>
-<section id="врезка" class="level2">
-<h2 class="anchored" data-anchor-id="врезка">Врезка</h2>
+<section id="section-1" class="level2">
+<h2 class="anchored" data-anchor-id="section-1"></h2>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Заголовок врезки
+Note
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Текст врезки. Бывают типы note, warning, important, tip, caution.</p>
+<div class="callout callout-style-default callout-note callout-empty-content callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+
+</div>
+</div>
 </div>
 </div>
 
 
-</section>
 </section>
 
 </main> <!-- /main -->
